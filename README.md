@@ -6,6 +6,8 @@ Site institucional de página única (landing page) para uma barbearia tradicion
 
 ---
 
+<h3>💻<a href="https://site-barbearia-lgpage.vercel.app/"> Acessar Site do Projeto Aqui</a></h3>
+
 ## ✨ Visão geral
 
 A aplicação é uma **single-page** construída com **Next.js (App Router)**. A navegação acontece por âncoras (`#sobre`, `#servicos`, etc.), com seções bem definidas e um visual escuro elegante que combina com a identidade de barbearia.
