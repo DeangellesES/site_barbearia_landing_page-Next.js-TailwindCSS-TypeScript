@@ -44,7 +44,7 @@ export default function Contact() {
                 <p className="text-sm font-semibold text-barbearia-200">
                   Siga a barbearia
                 </p>
-                <div className="mt-3 flex flex-wrap gap-3">
+                <div className="mt-3 flex flex-wrap gap-3 cursor-pointer">
                   {redes.map((rede) => (
                     <p
                       key={rede.nome}
