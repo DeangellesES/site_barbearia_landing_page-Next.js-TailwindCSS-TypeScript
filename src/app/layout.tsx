@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${playfair.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-barbearia-950 text-barbearia-100">
-        {children}
+        {children} 
       </body>
     </html>
   );
